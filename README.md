@@ -73,9 +73,11 @@ The app defaults to these same values when env vars are not set:
 
 ```bash
 # apps/api
-DATABASE_URL=postgresql://dev:dev@localhost:5432/candidate_tracker
+DATABASE_URL=postgresql://postgres:123456@127.0.0.1:5432/candidate_tracker
+TEST_DATABASE_URL=postgresql://postgres:123456@127.0.0.1:5432/candidate_tracker_test
 PORT=3001
 NODE_ENV=development
+
 
 # apps/web
 VITE_API_URL=http://localhost:3001
