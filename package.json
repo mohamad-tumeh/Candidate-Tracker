@@ -1,0 +1,14 @@
+{
+  "name": "candidate-tracker",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "db:migrate": "npm run db:migrate --workspace=apps/api",
+    "db:seed": "npm run db:seed --workspace=apps/api",
+    "test": "npm run test --workspace=packages/shared && npm run test --workspace=apps/api"
+  }
+}
